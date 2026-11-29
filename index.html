@@ -2,11 +2,14 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>FT7ajam | م. فتح الرحمن هجام</title>
   <meta name="description" content="موقع م. فتح الرحمن هجام (FT7ajam)، مهندس برمجة وشبكات. أنظمة للشركات والمنظمات، كاميرات مراقبة، إدارة مشاريع، وأكواد وخوارزميات.">
   <meta name="author" content="Eng. Fathelrahman Hajam">
-  <meta name="theme-color" content="#07090d">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="canonical" href="https://ftoohhaja35-arch.github.io/FT/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ar_SD">
@@ -27,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <style>html{background:#07090d}</style>
+  <style>html{background:#000}</style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -47,247 +50,256 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#content" data-en="Skip to content">تخطي إلى المحتوى</a>
+  <a class="skip" href="#home" data-en="Skip to content">تخطي إلى المحتوى</a>
   <canvas id="net" aria-hidden="true"></canvas>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="FT7ajam">
-      <span class="mark" aria-hidden="true">FT</span>
-      <span>FT7ajam</span>
-    </a>
-    <nav id="navLinks" class="nav-links" aria-label="أقسام الصفحة">
-      <a href="#top" data-en="Home">الرئيسية</a>
-      <a href="#about" data-en="About">نبذة</a>
-      <a href="#skills" data-en="Skills">المهارات</a>
-      <a href="#services" data-en="Services">الخدمات</a>
-      <a href="#projects" data-en="Projects">المشاريع</a>
-      <a href="#contact" data-en="Contact">تواصل</a>
-    </nav>
-    <div class="header-tools">
-      <button type="button" id="langToggle" class="lang-btn" aria-pressed="false" aria-label="Switch to English">EN</button>
-      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navLinks" aria-label="القائمة">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
 
-  <main id="content">
-    <div class="wrap hero" id="top">
-      <div class="hero-copy">
-        <p class="kicker" data-en="Programming · Networks · Systems">برمجة · شبكات · أنظمة</p>
-        <h1 data-en="Eng. Fathelrahman Hajam">م. فتح الرحمن هجام</h1>
-        <p class="name-sub" data-en="م. فتح الرحمن هجام">Eng. Fathelrahman Hajam</p>
-        <p class="role" data-en="Programming and Networks Engineer">مهندس برمجة وشبكات</p>
-        <p class="tagline" data-en="I build systems for companies and organizations, write code and creative algorithms, and manage projects from the idea through to operation.">أبني أنظمة للشركات والمنظمات، وأكتب الأكواد والخوارزميات، وأدير المشاريع من الفكرة حتى التشغيل.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://wa.me/249995990007" target="_blank" rel="noopener noreferrer" data-en="WhatsApp">واتساب</a>
-          <a class="btn btn-ghost" href="mailto:ftoohhaja35@gmail.com" data-en="Email">البريد</a>
-          <a class="btn btn-ghost" href="#contact" data-en="Contact">تواصل</a>
+  <div class="stage">
+    <div class="device" id="app">
+      <header class="topbar">
+        <a class="brand" href="#home" data-open-tab="home">
+          <span class="mark" aria-hidden="true">FT</span>
+          <span>FT7ajam</span>
+        </a>
+        <div class="top-actions">
+          <button type="button" id="langToggle" class="bar-btn" aria-pressed="false" aria-label="Switch to English">EN</button>
+          <button type="button" class="bar-btn bar-btn-strong" data-open-sheet data-en="Contact" aria-haspopup="dialog">تواصل</button>
         </div>
-        <p class="hero-phone"><a href="tel:+249995990007" dir="ltr">+249 995 990 007</a></p>
-      </div>
-      <div class="portrait-wrap">
-        <div class="portrait">
-          <img src="assets/profile.jpg" width="760" height="760" alt="صورة م. فتح الرحمن هجام" data-alt-ar="صورة م. فتح الرحمن هجام" data-alt-en="Portrait of Eng. Fathelrahman Hajam" fetchpriority="high" decoding="async">
-        </div>
-        <p class="portrait-caption">FT7ajam</p>
-      </div>
-    </div>
+      </header>
 
-    <section id="about" aria-labelledby="about-title">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="index">01</span>
-          <h2 id="about-title" data-en="About">نبذة</h2>
-        </div>
-        <div class="panel about-grid">
-          <p data-en="I am an engineer focused on programming and networks. I design and build systems for companies and organizations, manage projects and institutions, and write project documents that are clear enough to carry out.">أنا مهندس متخصص في البرمجة والشبكات. أصمّم وأبني أنظمة تخدم الشركات والمنظمات، وأدير المشاريع والمؤسسات، وأكتب وثائق المشاريع بصياغة واضحة يمكن تنفيذها.</p>
-          <p data-en="The work spans several operating environments, CCTV installation, mobile programming, and professional AI-generated images. Alongside the technical side, I have experience in humanitarian work and organization management.">يغطي العمل بيئات تشغيل متعددة، وتركيب كاميرات المراقبة، وبرمجة الهواتف، وإنتاج صور احترافية بالذكاء الاصطناعي. وإلى جانب الجانب التقني، لدي خبرة في العمل الإنساني وإدارة المنظمات.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" aria-labelledby="skills-title">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="index">02</span>
-          <h2 id="skills-title" data-en="Systems and platforms">الأنظمة والبيئات</h2>
-        </div>
-        <p class="lead" data-en="Operating systems and platforms I use in day-to-day engineering work.">أنظمة تشغيل ومنصات أستخدمها في العمل الهندسي اليومي.</p>
-        <ul class="os-list">
-          <li class="os-card">
-            <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M8 18v2M16 18v2M7 20h10"/><path d="M8 10h2M12 10h4M8 13h8"/></svg>
-            </span>
-            <span class="os-name" data-en="Kali Linux">كالي لينكس</span>
-            <span class="os-sub" data-en="كالي لينكس">Kali Linux</span>
-          </li>
-          <li class="os-card">
-            <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
-            </span>
-            <span class="os-name" data-en="Red Hat">ريد هات</span>
-            <span class="os-sub" data-en="ريد هات">Red Hat</span>
-          </li>
-          <li class="os-card">
-            <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M12 15v5M4 12h5M15 12h5"/></svg>
-            </span>
-            <span class="os-name" data-en="Ubuntu">أوبونتو</span>
-            <span class="os-sub" data-en="أوبونتو">Ubuntu</span>
-          </li>
-          <li class="os-card">
-            <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/></svg>
-            </span>
-            <span class="os-name" data-en="Odoo">أودو</span>
-            <span class="os-sub" data-en="أودو">Odoo</span>
-          </li>
-          <li class="os-card">
-            <span class="os-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
-            </span>
-            <span class="os-name" data-en="Windows">ويندوز</span>
-            <span class="os-sub" data-en="ويندوز">Windows</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="services" aria-labelledby="services-title">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="index">03</span>
-          <h2 id="services-title" data-en="Services">الخدمات</h2>
-        </div>
-        <p class="lead" data-en="Practical work for people, companies, and organizations.">عمل عملي للأفراد والشركات والمنظمات.</p>
-        <div class="cards">
-          <article class="service">
-            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h4l2-2h4l2 2h4v11H4z"/><circle cx="12" cy="13" r="3"/></svg></div>
-            <h3 data-en="CCTV installation">تركيب كاميرات المراقبة</h3>
-            <p data-en="Camera setup and monitoring systems for sites that need a clear view of what is happening.">تجهيز كاميرات وأنظمة مراقبة للمواقع التي تحتاج رؤية واضحة لما يجري.</p>
-          </article>
-          <article class="service">
-            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="18" rx="2"/><path d="M11 18h2"/></svg></div>
-            <h3 data-en="Mobile programming">برمجة الهواتف</h3>
-            <p data-en="Software work on mobile phones, shaped around the task at hand.">عمل برمجي على الهواتف المحمولة بحسب طبيعة المهمة المطلوبة.</p>
-          </article>
-          <article class="service">
-            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
-            <h3 data-en="Systems for organizations">أنظمة للشركات والمنظمات</h3>
-            <p data-en="Building operational systems that companies and organizations can run their daily work on.">بناء أنظمة تشغيلية تعتمد عليها الشركات والمنظمات في عملها اليومي.</p>
-          </article>
-          <article class="service">
-            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h8l5 5v13H7z"/><path d="M15 3v5h5M9 13h7M9 17h5"/></svg></div>
-            <h3 data-en="Project editing and writing">تحرير وكتابة المشاريع</h3>
-            <p data-en="Editing and writing projects so the idea, scope, and plan are clear enough to execute.">صياغة المشاريع وتحريرها بحيث تكون الفكرة والنطاق والخطة قابلة للتنفيذ.</p>
-          </article>
-          <article class="service">
-            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="2.2"/><circle cx="16" cy="9" r="2.2"/><path d="M4.5 18c.6-2.2 2.2-3.4 3.5-3.4S11 15.8 11.6 18M12.4 18c.6-2.2 2.2-3.4 3.5-3.4s3 .1 3.6 3.4"/></svg></div>
-            <h3 data-en="Humanitarian work">العمل الإنساني</h3>
-            <p data-en="Experience with humanitarian programs and with organizing the work around them.">خبرة في البرامج الإنسانية وفي تنظيم العمل المرتبط بها.</p>
-          </article>
-          <article class="service">
-            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h11v14H8z"/><path d="M5 7h3v13H5z"/><path d="M11 9h5M11 13h5"/></svg></div>
-            <h3 data-en="Project and organization management">إدارة المشاريع والمنظمات</h3>
-            <p data-en="Planning, coordination, and management so teams and institutions stay on a clear path.">تخطيط العمل وتنسيقه وإدارته حتى تبقى الفرق والمؤسسات على مسار واضح.</p>
-          </article>
-          <article class="service">
-            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l5-4 4 3 3-2 6 4"/><path d="M16 4l1 2 2 .4-1.6 1.3.5 2L16 8.8 13.1 9.7l.5-2L12 6.4 14 6z"/></svg></div>
-            <h3 data-en="AI-generated images">صور بالذكاء الاصطناعي</h3>
-            <p data-en="Professional images produced with AI for identities, campaigns, and presentations.">إنتاج صور احترافية بالذكاء الاصطناعي للهويات والحملات والعروض.</p>
-          </article>
-          <article class="service">
-            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg></div>
-            <h3 data-en="Code and algorithms">أكواد وخوارزميات</h3>
-            <p data-en="Crafting code and creative algorithms aimed at a specific problem.">صياغة الأكواد والخوارزميات الإبداعية لمعالجة مسألة بعينها.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!--
-      PROJECTS — edit these cards when a real project is ready.
-      Arabic text is the element content. English is the data-en attribute.
-      Replace the href on each "project-link" with the project URL.
-      المشاريع — عدّل البطاقات عند جاهزية المشروع: النص العربي داخل العنصر، والإنجليزي في data-en، والرابط في href.
-    -->
-    <section id="projects" aria-labelledby="projects-title">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="index">04</span>
-          <h2 id="projects-title" data-en="Projects">المشاريع</h2>
-        </div>
-        <p class="lead" data-en="Placeholder cards. Edit the title, description, and link in index.html when a project is ready.">بطاقات مبدئية. عدّل العنوان والوصف والرابط داخل index.html عندما يجهز المشروع.</p>
-        <div class="projects">
-          <article class="project">
-            <div class="project-top">
-              <span>PROJECT_01</span>
-              <span class="chip" data-en="Draft">مسودة</span>
+      <div class="screens">
+        <section class="screen is-active" id="home" role="tabpanel" aria-labelledby="tab-home">
+          <div class="hero">
+            <div class="avatar">
+              <img src="assets/profile.jpg" width="760" height="760" alt="صورة م. فتح الرحمن هجام" data-alt-ar="صورة م. فتح الرحمن هجام" data-alt-en="Portrait of Eng. Fathelrahman Hajam" fetchpriority="high" decoding="async">
             </div>
-            <h3 data-en="Organization system">نظام مؤسسي</h3>
-            <p data-en="An operational system for a company or organization. Replace this text with the real project.">نظام تشغيلي لشركة أو منظمة. استبدل هذا النص بوصف المشروع الفعلي.</p>
-            <a class="project-link" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="On GitHub">على GitHub</a>
-          </article>
+            <p class="kicker" data-en="Programming · Networks · Systems">برمجة · شبكات · أنظمة</p>
+            <h1 data-en="Eng. Fathelrahman Hajam">م. فتح الرحمن هجام</h1>
+            <p class="name-sub" data-en="م. فتح الرحمن هجام">Eng. Fathelrahman Hajam</p>
+            <p class="role" data-en="Programming and Networks Engineer">مهندس برمجة وشبكات</p>
+            <p class="tagline" data-en="I build systems for companies and organizations, write code and creative algorithms, and manage projects from the idea through to operation.">أبني أنظمة للشركات والمنظمات، وأكتب الأكواد والخوارزميات، وأدير المشاريع من الفكرة حتى التشغيل.</p>
+            <button type="button" class="cta" data-open-sheet data-en="Contact me">تواصل معي</button>
+          </div>
+
+          <div class="visuals">
+            <button type="button" class="visual" data-open-tab="projects">
+              <img src="assets/algo-neural.jpg" width="1280" height="720" alt="شبكة عصبونية متوهجة" data-alt-ar="شبكة عصبونية متوهجة" data-alt-en="Glowing neural network" decoding="async">
+              <span class="visual-copy">
+                <strong data-en="AI and algorithms">الذكاء والخوارزميات</strong>
+                <small data-en="Code, models, and generated images">أكواد ونماذج وصور مولّدة</small>
+              </span>
+            </button>
+            <button type="button" class="visual" data-open-tab="skills">
+              <img src="assets/algo-network.jpg" width="1280" height="720" alt="عقد شبكية وقفل أمان" data-alt-ar="عقد شبكية وقفل أمان" data-alt-en="Network nodes and a security lock" decoding="async">
+              <span class="visual-copy">
+                <strong data-en="Networks and security">الشبكات والأمان</strong>
+                <small data-en="Operating systems and connected infrastructure">أنظمة تشغيل وبنى متصلة</small>
+              </span>
+            </button>
+            <button type="button" class="visual" data-open-tab="services">
+              <img src="assets/algo-systems.jpg" width="1280" height="720" alt="طبقات أنظمة مؤسسية" data-alt-ar="طبقات أنظمة مؤسسية" data-alt-en="Layered enterprise systems" decoding="async">
+              <span class="visual-copy">
+                <strong data-en="Enterprise systems">الأنظمة المؤسسية</strong>
+                <small data-en="Systems for companies and organizations">أنظمة للشركات والمنظمات</small>
+              </span>
+            </button>
+          </div>
+
+          <h2 data-en="About">نبذة</h2>
+          <div class="group about">
+            <p data-en="I am an engineer focused on programming and networks. I design and build systems for companies and organizations, manage projects and institutions, and write project documents that are clear enough to carry out.">أنا مهندس متخصص في البرمجة والشبكات. أصمّم وأبني أنظمة تخدم الشركات والمنظمات، وأدير المشاريع والمؤسسات، وأكتب وثائق المشاريع بصياغة واضحة يمكن تنفيذها.</p>
+            <p data-en="The work spans several operating environments, CCTV installation, mobile programming, and professional AI-generated images. Alongside the technical side, I have experience in humanitarian work and organization management.">يغطي العمل بيئات تشغيل متعددة، وتركيب كاميرات المراقبة، وبرمجة الهواتف، وإنتاج صور احترافية بالذكاء الاصطناعي. وإلى جانب الجانب التقني، لدي خبرة في العمل الإنساني وإدارة المنظمات.</p>
+          </div>
+
+          <p class="fine" data-en="Eng. Fathelrahman Hajam — programming and networks.">م. فتح الرحمن هجام — برمجة وشبكات.</p>
+        </section>
+
+        <section class="screen" id="skills" role="tabpanel" aria-labelledby="tab-skills" hidden>
+          <figure class="banner">
+            <img src="assets/algo-network.jpg" width="1280" height="720" alt="عقد شبكية وقفل أمان" data-alt-ar="عقد شبكية وقفل أمان" data-alt-en="Network nodes and a security lock" decoding="async">
+            <figcaption>
+              <h2 data-en="Systems and platforms">الأنظمة والبيئات</h2>
+              <p data-en="Operating systems and platforms I use in day-to-day engineering work.">أنظمة تشغيل ومنصات أستخدمها في العمل الهندسي اليومي.</p>
+            </figcaption>
+          </figure>
+          <ul class="group os-list">
+            <li class="row">
+              <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M8 18v2M16 18v2M7 20h10M8 10h8M8 13h6"/></svg></span>
+              <span><strong data-en="Kali Linux">كالي لينكس</strong><small data-en="كالي لينكس">Kali Linux</small></span>
+            </li>
+            <li class="row">
+              <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></span>
+              <span><strong data-en="Red Hat">ريد هات</strong><small data-en="ريد هات">Red Hat</small></span>
+            </li>
+            <li class="row">
+              <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M12 15v5M4 12h5M15 12h5"/></svg></span>
+              <span><strong data-en="Ubuntu">أوبونتو</strong><small data-en="أوبونتو">Ubuntu</small></span>
+            </li>
+            <li class="row">
+              <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/></svg></span>
+              <span><strong data-en="Odoo">أودو</strong><small data-en="أودو">Odoo</small></span>
+            </li>
+            <li class="row">
+              <span class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+              <span><strong data-en="Windows">ويندوز</strong><small data-en="ويندوز">Windows</small></span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="screen" id="services" role="tabpanel" aria-labelledby="tab-services" hidden>
+          <figure class="banner">
+            <img src="assets/algo-systems.jpg" width="1280" height="720" alt="طبقات أنظمة مؤسسية" data-alt-ar="طبقات أنظمة مؤسسية" data-alt-en="Layered enterprise systems" decoding="async">
+            <figcaption>
+              <h2 data-en="Services">الخدمات</h2>
+              <p data-en="Practical work for people, companies, and organizations.">عمل عملي للأفراد والشركات والمنظمات.</p>
+            </figcaption>
+          </figure>
+          <div class="group services">
+            <article class="cell">
+              <span class="badge amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h4l2-2h4l2 2h4v11H4z"/><circle cx="12" cy="13" r="3"/></svg></span>
+              <div>
+                <h3 data-en="CCTV installation">تركيب كاميرات المراقبة</h3>
+                <p data-en="Camera setup and monitoring systems for sites that need a clear view of what is happening.">تجهيز كاميرات وأنظمة مراقبة للمواقع التي تحتاج رؤية واضحة لما يجري.</p>
+              </div>
+            </article>
+            <article class="cell">
+              <span class="badge amber" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="18" rx="2"/><path d="M11 18h2"/></svg></span>
+              <div>
+                <h3 data-en="Mobile programming">برمجة الهواتف</h3>
+                <p data-en="Software work on mobile phones, shaped around the task at hand.">عمل برمجي على الهواتف المحمولة بحسب طبيعة المهمة المطلوبة.</p>
+              </div>
+            </article>
+            <article class="cell">
+              <span class="badge amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></span>
+              <div>
+                <h3 data-en="Systems for organizations">أنظمة للشركات والمنظمات</h3>
+                <p data-en="Building operational systems that companies and organizations can run their daily work on.">بناء أنظمة تشغيلية تعتمد عليها الشركات والمنظمات في عملها اليومي.</p>
+              </div>
+            </article>
+            <article class="cell">
+              <span class="badge amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h8l5 5v13H7z"/><path d="M15 3v5h5M9 13h7M9 17h5"/></svg></span>
+              <div>
+                <h3 data-en="Project editing and writing">تحرير وكتابة المشاريع</h3>
+                <p data-en="Editing and writing projects so the idea, scope, and plan are clear enough to execute.">صياغة المشاريع وتحريرها بحيث تكون الفكرة والنطاق والخطة قابلة للتنفيذ.</p>
+              </div>
+            </article>
+            <article class="cell">
+              <span class="badge amber" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="2.2"/><circle cx="16" cy="9" r="2.2"/><path d="M4.5 18c.6-2.2 2.2-3.4 3.5-3.4S11 15.8 11.6 18M12.4 18c.6-2.2 2.2-3.4 3.5-3.4s3 .1 3.6 3.4"/></svg></span>
+              <div>
+                <h3 data-en="Humanitarian work">العمل الإنساني</h3>
+                <p data-en="Experience with humanitarian programs and with organizing the work around them.">خبرة في البرامج الإنسانية وفي تنظيم العمل المرتبط بها.</p>
+              </div>
+            </article>
+            <article class="cell">
+              <span class="badge amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h11v14H8z"/><path d="M5 7h3v13H5z"/><path d="M11 9h5M11 13h5"/></svg></span>
+              <div>
+                <h3 data-en="Project and organization management">إدارة المشاريع والمنظمات</h3>
+                <p data-en="Planning, coordination, and management so teams and institutions stay on a clear path.">تخطيط العمل وتنسيقه وإدارته حتى تبقى الفرق والمؤسسات على مسار واضح.</p>
+              </div>
+            </article>
+            <article class="cell">
+              <span class="badge amber" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l5-4 4 3 3-2 6 4"/></svg></span>
+              <div>
+                <h3 data-en="AI-generated images">صور بالذكاء الاصطناعي</h3>
+                <p data-en="Professional images produced with AI for identities, campaigns, and presentations.">إنتاج صور احترافية بالذكاء الاصطناعي للهويات والحملات والعروض.</p>
+              </div>
+            </article>
+            <article class="cell">
+              <span class="badge amber" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg></span>
+              <div>
+                <h3 data-en="Code and algorithms">أكواد وخوارزميات</h3>
+                <p data-en="Crafting code and creative algorithms aimed at a specific problem.">صياغة الأكواد والخوارزميات الإبداعية لمعالجة مسألة بعينها.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!--
+          PROJECTS — edit these cards when a real project is ready.
+          Arabic text is the element content. English is the data-en attribute.
+          Replace the href on each project link with the project URL.
+          المشاريع — عدّل البطاقات عند جاهزية المشروع.
+        -->
+        <section class="screen" id="projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
+          <div class="screen-intro">
+            <h2 data-en="Projects">المشاريع</h2>
+            <p data-en="Placeholder cards. Edit the title, description, and link in index.html when a project is ready.">بطاقات مبدئية. عدّل العنوان والوصف والرابط داخل index.html عندما يجهز المشروع.</p>
+          </div>
           <article class="project">
-            <div class="project-top">
-              <span>PROJECT_02</span>
-              <span class="chip" data-en="Draft">مسودة</span>
+            <img src="assets/algo-systems.jpg" width="1280" height="720" alt="طبقات أنظمة مؤسسية" data-alt-ar="طبقات أنظمة مؤسسية" data-alt-en="Layered enterprise systems" decoding="async">
+            <div class="project-body">
+              <div class="project-top"><span>PROJECT_01</span><span class="chip" data-en="Draft">مسودة</span></div>
+              <h3 data-en="Organization system">نظام مؤسسي</h3>
+              <p data-en="An operational system for a company or organization. Replace this text with the real project.">نظام تشغيلي لشركة أو منظمة. استبدل هذا النص بوصف المشروع الفعلي.</p>
+              <a href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="On GitHub">على GitHub</a>
             </div>
-            <h3 data-en="Network setup">بنية شبكات</h3>
-            <p data-en="A network design and rollout. Replace this text with the real project.">تصميم شبكة وتنفيذها. استبدل هذا النص بوصف المشروع الفعلي.</p>
-            <a class="project-link" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="On GitHub">على GitHub</a>
           </article>
           <article class="project">
-            <div class="project-top">
-              <span>PROJECT_03</span>
-              <span class="chip" data-en="Draft">مسودة</span>
+            <img src="assets/algo-network.jpg" width="1280" height="720" alt="عقد شبكية وقفل أمان" data-alt-ar="عقد شبكية وقفل أمان" data-alt-en="Network nodes and a security lock" decoding="async">
+            <div class="project-body">
+              <div class="project-top"><span>PROJECT_02</span><span class="chip" data-en="Draft">مسودة</span></div>
+              <h3 data-en="Network setup">بنية شبكات</h3>
+              <p data-en="A network design and rollout. Replace this text with the real project.">تصميم شبكة وتنفيذها. استبدل هذا النص بوصف المشروع الفعلي.</p>
+              <a href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="On GitHub">على GitHub</a>
             </div>
-            <h3 data-en="Applied algorithm">خوارزمية تطبيقية</h3>
-            <p data-en="A custom program or algorithm. Replace this text with the real project.">برنامج أو خوارزمية مخصصة. استبدل هذا النص بوصف المشروع الفعلي.</p>
-            <a class="project-link" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="On GitHub">على GitHub</a>
           </article>
-        </div>
-        <div class="github-row">
-          <a class="btn btn-ghost" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="Repositories on GitHub">المستودعات على GitHub</a>
+          <article class="project">
+            <img src="assets/algo-neural.jpg" width="1280" height="720" alt="شبكة عصبونية متوهجة" data-alt-ar="شبكة عصبونية متوهجة" data-alt-en="Glowing neural network" decoding="async">
+            <div class="project-body">
+              <div class="project-top"><span>PROJECT_03</span><span class="chip" data-en="Draft">مسودة</span></div>
+              <h3 data-en="Applied algorithm">خوارزمية تطبيقية</h3>
+              <p data-en="A custom program or algorithm. Replace this text with the real project.">برنامج أو خوارزمية مخصصة. استبدل هذا النص بوصف المشروع الفعلي.</p>
+              <a href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="On GitHub">على GitHub</a>
+            </div>
+          </article>
+        </section>
+      </div>
+
+      <nav class="tabbar" role="tablist" aria-label="أقسام التطبيق">
+        <button type="button" class="tab is-active" id="tab-home" role="tab" aria-selected="true" aria-controls="home" data-tab="home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-9.5z"/></svg>
+          <span data-en="Home">الرئيسية</span>
+        </button>
+        <button type="button" class="tab" id="tab-skills" role="tab" aria-selected="false" aria-controls="skills" data-tab="skills" tabindex="-1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>
+          <span data-en="Skills">المهارات</span>
+        </button>
+        <button type="button" class="tab" id="tab-services" role="tab" aria-selected="false" aria-controls="services" data-tab="services" tabindex="-1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span data-en="Services">الخدمات</span>
+        </button>
+        <button type="button" class="tab" id="tab-projects" role="tab" aria-selected="false" aria-controls="projects" data-tab="projects" tabindex="-1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v8A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5v-10z"/></svg>
+          <span data-en="Projects">المشاريع</span>
+        </button>
+      </nav>
+
+      <div class="sheet" id="sheet" hidden>
+        <button type="button" class="sheet-backdrop" data-close-sheet data-en-label="Close" aria-label="إغلاق"></button>
+        <div class="sheet-stack" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+          <div class="sheet-group">
+            <p class="sheet-title" id="sheetTitle" data-en="Contact me">تواصل معي</p>
+            <a class="sheet-action" href="https://wa.me/249995990007" target="_blank" rel="noopener noreferrer">
+              <span class="sheet-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 18.5 6.8 16A7.5 7.5 0 1 1 8.2 17.4L6 18.5z"/><path d="M9 10.2c.2 1.6 1.8 3.1 3.4 3.5.4.1.8 0 1.1-.3l.7-.8c.2-.2.1-.5-.1-.7l-1.2-.7c-.2-.1-.5 0-.6.2l-.3.5c-.8-.3-1.4-.9-1.7-1.6l.5-.3c.2-.1.3-.4.2-.6l-.7-1.2c-.1-.2-.4-.3-.7-.2l-.8.6c-.3.2-.4.6-.3 1z"/></svg></span>
+              <span class="sheet-text"><strong data-en="WhatsApp">واتساب</strong><small dir="ltr">+249 995 990 007</small></span>
+            </a>
+            <a class="sheet-action" href="tel:+249995990007">
+              <span class="sheet-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 3.5h2.2l1.2 3.1-1.6 1a12 12 0 0 0 5.6 5.6l1-1.6 3.1 1.2V18a2 2 0 0 1-2.2 2A15.5 15.5 0 0 1 4 6.7 2 2 0 0 1 6 4.5h2z"/></svg></span>
+              <span class="sheet-text"><strong data-en="Call">اتصال</strong><small dir="ltr">+249 995 990 007</small></span>
+            </a>
+            <a class="sheet-action" href="mailto:ftoohhaja35@gmail.com">
+              <span class="sheet-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
+              <span class="sheet-text"><strong data-en="Email">بريد إلكتروني</strong><small dir="ltr">ftoohhaja35@gmail.com</small></span>
+            </a>
+            <a class="sheet-action" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer">
+              <span class="sheet-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2.5-6-3m12 6v-3.9a3.1 3.1 0 0 0-.9-2.4c3 0 6-1.4 6-6.2a4.7 4.7 0 0 0-1.3-3.2 4.4 4.4 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.2 12.2 0 0 0-6.2 0C6.3 2.8 5.2 3.1 5.2 3.1a4.4 4.4 0 0 0-.1 3.2A4.7 4.7 0 0 0 3.8 9.5c0 4.8 3 6.2 6 6.2a3.1 3.1 0 0 0-.9 2.4V22"/></svg></span>
+              <span class="sheet-text"><strong>GitHub</strong><small dir="ltr">ftoohhaja35-arch</small></span>
+            </a>
+          </div>
+          <button type="button" class="sheet-cancel" data-close-sheet data-en="Close">إلغاء</button>
         </div>
       </div>
-    </section>
-
-    <section id="contact" aria-labelledby="contact-title">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="index">05</span>
-          <h2 id="contact-title" data-en="Contact">تواصل</h2>
-        </div>
-        <p class="lead" data-en="Phone, WhatsApp, or email.">هاتف، واتساب، أو بريد.</p>
-        <div class="contact-grid">
-          <a class="contact-card" href="tel:+249995990007">
-            <span class="contact-label" data-en="Phone">هاتف</span>
-            <span class="contact-value" dir="ltr">+249 995 990 007</span>
-          </a>
-          <a class="contact-card" href="https://wa.me/249995990007" target="_blank" rel="noopener noreferrer">
-            <span class="contact-label" data-en="WhatsApp">واتساب</span>
-            <span class="contact-value" dir="ltr">+249 995 990 007</span>
-          </a>
-          <a class="contact-card" href="mailto:ftoohhaja35@gmail.com">
-            <span class="contact-label" data-en="Email">البريد</span>
-            <span class="contact-value" dir="ltr">ftoohhaja35@gmail.com</span>
-          </a>
-          <a class="contact-card" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer">
-            <span class="contact-label" data-en="GitHub">GitHub</span>
-            <span class="contact-value" dir="ltr">ftoohhaja35-arch</span>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <p>© <span id="year">2026</span> FT7ajam</p>
-      <p data-en="Eng. Fathelrahman Hajam — programming and networks.">م. فتح الرحمن هجام — برمجة وشبكات.</p>
     </div>
-  </footer>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
