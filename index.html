@@ -1,410 +1,293 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>I D H | نظام التحكم الخيري</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FT7ajam | م. فتح الرحمن هجام</title>
+  <meta name="description" content="موقع م. فتح الرحمن هجام (FT7ajam)، مهندس برمجة وشبكات. أنظمة للشركات والمنظمات، كاميرات مراقبة، إدارة مشاريع، وأكواد وخوارزميات.">
+  <meta name="author" content="Eng. Fathelrahman Hajam">
+  <meta name="theme-color" content="#07090d">
+  <link rel="canonical" href="https://ftoohhaja35-arch.github.io/FT/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SD">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="FT7ajam">
+  <meta property="og:title" content="FT7ajam | م. فتح الرحمن هجام">
+  <meta property="og:description" content="مهندس برمجة وشبكات. أنظمة للشركات والمنظمات، شبكات، كاميرات مراقبة، إدارة مشاريع، وأكواد وخوارزميات.">
+  <meta property="og:url" content="https://ftoohhaja35-arch.github.io/FT/">
+  <meta property="og:image" content="https://ftoohhaja35-arch.github.io/FT/assets/profile.jpg">
+  <meta property="og:image:alt" content="صورة م. فتح الرحمن هجام">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="FT7ajam | م. فتح الرحمن هجام">
+  <meta name="twitter:description" content="مهندس برمجة وشبكات. أنظمة، شبكات، وإدارة مشاريع.">
+  <meta name="twitter:image" content="https://ftoohhaja35-arch.github.io/FT/assets/profile.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>html{background:#07090d}</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Fathelrahman Hajam",
+    "alternateName": ["فتح الرحمن هجام", "FT7ajam"],
+    "jobTitle": "Programming and Networks Engineer",
+    "url": "https://ftoohhaja35-arch.github.io/FT/",
+    "image": "https://ftoohhaja35-arch.github.io/FT/assets/profile.jpg",
+    "email": "mailto:ftoohhaja35@gmail.com",
+    "telephone": "+249995990007",
+    "sameAs": [
+      "https://github.com/ftoohhaja35-arch",
+      "https://wa.me/249995990007"
+    ]
+  }
+  </script>
 </head>
-
 <body>
-    <section class="login-screen" id="loginScreen">
-        <div class="login-card">
-            <div class="login-brand">
-                <div class="brand-mark">I<span>D</span>H</div><strong>منظمة I D H الخيرية</strong>
-            </div>
-            <p class="eyebrow">بوابة التحكم الآمنة</p>
-            <h1 id="authTitle">تسجيل الدخول</h1>
-            <p class="login-subtitle" id="authSubtitle">أدخل اسم المستخدم وكلمة المرور للوصول إلى لوحة المعلومات.</p>
-            <div class="auth-tabs" role="tablist" aria-label="الوصول إلى الحساب">
-                <button class="auth-tab active" type="button" role="tab" aria-selected="true"
-                    data-auth-mode="login">تسجيل الدخول</button>
-                <button class="auth-tab" type="button" role="tab" aria-selected="false" data-auth-mode="register">طلب
-                    حساب</button>
-            </div>
-            <form id="loginForm">
-                <label for="username">اسم المستخدم</label>
-                <input id="username" name="username" type="text" autocomplete="username" placeholder="أدخل اسم المستخدم"
-                    required />
-                <label for="password">كلمة المرور</label>
-                <div class="password-field">
-                    <input id="password" name="password" type="password" autocomplete="current-password"
-                        placeholder="أدخل كلمة المرور" required />
-                    <button class="password-toggle" type="button" aria-label="إظهار كلمة المرور"
-                        aria-pressed="false">إظهار</button>
-                </div>
-                <p class="login-error" id="loginError" role="alert"></p>
-                <button class="text-link-btn" id="forgotPasswordLink" type="button">هل نسيت كلمة المرور؟</button>
-                <button class="login-btn" type="submit">دخول إلى لوحة التحكم <span>←</span></button>
-            </form>
-            <form id="forgotPasswordForm" hidden>
-                <p class="auth-step-note">أدخل اسم المستخدم لاستلام رمز إعادة تعيين كلمة المرور.</p>
-                <label for="forgotUsername">اسم المستخدم</label>
-                <input id="forgotUsername" name="username" type="text" autocomplete="username"
-                    placeholder="أدخل اسم المستخدم" required />
-                <p class="register-message" id="forgotPasswordMessage" role="status"></p>
-                <button class="login-btn" type="submit">إرسال رمز الاستعادة <span>←</span></button>
-                <button class="auth-return" type="button" data-auth-return="login">عودة لتسجيل الدخول</button>
-            </form>
-            <form id="passwordResetOtpForm" hidden>
-                <p class="auth-step-note" id="passwordResetOtpMessage">أدخل الرمز ثم اختر كلمة مرور جديدة.</p>
-                <label for="passwordResetCode">رمز التحقق</label>
-                <input class="otp-code-input" id="passwordResetCode" name="code" type="text" inputmode="numeric"
-                    autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required />
-                <label for="passwordResetNewPassword">كلمة المرور الجديدة</label>
-                <div class="password-field">
-                    <input id="passwordResetNewPassword" name="newPassword" type="password" autocomplete="new-password"
-                        minlength="12" maxlength="72" placeholder="12 حرفًا على الأقل" required />
-                    <button class="password-toggle" type="button" aria-label="إظهار كلمة المرور"
-                        aria-pressed="false">إظهار</button>
-                </div>
-                <label for="passwordResetConfirmation">تأكيد كلمة المرور</label>
-                <div class="password-field">
-                    <input id="passwordResetConfirmation" name="confirmation" type="password"
-                        autocomplete="new-password" minlength="12" maxlength="72" placeholder="أعد كتابة كلمة المرور"
-                        required />
-                    <button class="password-toggle" type="button" aria-label="إظهار كلمة المرور"
-                        aria-pressed="false">إظهار</button>
-                </div>
-                <p class="register-message" id="passwordResetOtpError" role="alert"></p>
-                <button class="login-btn" type="submit">تغيير كلمة المرور <span>←</span></button>
-                <button class="auth-return" type="button" data-auth-return="login">عودة لتسجيل الدخول</button>
-            </form>
-            <form id="registerForm" hidden>
-                <label for="registerUsername">اسم المستخدم</label>
-                <input id="registerUsername" name="username" type="text" autocomplete="username"
-                    pattern="(?:[A-Za-z0-9_.]|-){3,32}" minlength="3" maxlength="32"
-                    placeholder="3 إلى 32 حرفًا أو رقمًا" required />
-                <label for="registerEmail">البريد الإلكتروني</label>
-                <input id="registerEmail" name="email" type="email" autocomplete="email" maxlength="254"
-                    placeholder="name@example.com" required />
-                <label for="registerPassword">كلمة المرور</label>
-                <div class="password-field">
-                    <input id="registerPassword" name="password" type="password" autocomplete="new-password"
-                        minlength="12" maxlength="72" placeholder="12 حرفًا على الأقل" required />
-                    <button class="password-toggle" type="button" aria-label="إظهار كلمة المرور"
-                        aria-pressed="false">إظهار</button>
-                </div>
-                <label for="registerConfirmation">تأكيد كلمة المرور</label>
-                <div class="password-field">
-                    <input id="registerConfirmation" name="confirmation" type="password" autocomplete="new-password"
-                        minlength="12" maxlength="72" placeholder="أعد كتابة كلمة المرور" required />
-                    <button class="password-toggle" type="button" aria-label="إظهار كلمة المرور"
-                        aria-pressed="false">إظهار</button>
-                </div>
-                <p class="register-message" id="registerMessage" role="status" aria-live="polite"></p>
-                <button class="login-btn" type="submit">إرسال طلب إنشاء حساب <span>←</span></button>
-            </form>
-            <form id="emailEnrollmentForm" hidden>
-                <p class="auth-step-note">هذا الحساب يحتاج إلى تسجيل بريد إلكتروني قبل تفعيل رمز الدخول.</p>
-                <label for="enrollmentEmail">البريد الإلكتروني</label>
-                <input id="enrollmentEmail" name="email" type="email" autocomplete="email" maxlength="254"
-                    placeholder="name@example.com" required />
-                <p class="register-message" id="enrollmentMessage" role="status" aria-live="polite"></p>
-                <button class="login-btn" type="submit">إرسال رمز التحقق <span>←</span></button>
-                <button class="auth-return" type="button" data-auth-return="login">عودة لتسجيل الدخول</button>
-            </form>
-            <form id="loginOtpForm" hidden>
-                <p class="auth-step-note" id="loginOtpMessage">أدخل رمز التحقق المرسل إلى بريدك الإلكتروني.</p>
-                <label for="loginOtpCode">رمز التحقق</label>
-                <input class="otp-code-input" id="loginOtpCode" name="code" type="text" inputmode="numeric"
-                    autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required />
-                <p class="register-message" id="loginOtpError" role="alert"></p>
-                <button class="login-btn" type="submit">تحقق وتسجيل الدخول <span>←</span></button>
-                <button class="auth-return" type="button" data-auth-return="login">عودة لتسجيل الدخول</button>
-            </form>
-            <form id="registerOtpForm" hidden>
-                <p class="auth-step-note" id="registerOtpMessage">أدخل رمز التحقق المرسل إلى بريدك الإلكتروني.</p>
-                <label for="registerOtpCode">رمز التحقق</label>
-                <input class="otp-code-input" id="registerOtpCode" name="code" type="text" inputmode="numeric"
-                    autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required />
-                <p class="register-message" id="registerOtpError" role="alert"></p>
-                <button class="login-btn" type="submit">تأكيد البريد وإرسال الطلب <span>←</span></button>
-                <button class="auth-return" type="button" data-auth-return="register">عودة لطلب الحساب</button>
-            </form>
-            <small class="login-note">حسابات منظمة I D H الخيرية</small>
-        </div>
-    </section>
-    <div class="app-shell">
-        <aside class="sidebar" id="sidebar">
-            <div class="brand">
-                <div class="brand-mark">I<span>D</span>H</div>
-                <div>
-                    <strong>I D H</strong>
-                    <small>منظمة خيرية</small>
-                </div>
-            </div>
-            <div class="org-switcher">
-                <span class="org-avatar">ID</span>
-                <span><b>منظمة I D H</b><small>المقر الرئيسي</small></span>
-                <button aria-label="تبديل المنظمة">⌄</button>
-            </div>
-            <nav class="main-nav" aria-label="التنقل الرئيسي">
-                <p>إدارة المنظمة</p>
-                <a class="active" href="#dashboard"><span>▦</span> لوحة المعلومات</a>
-                <a href="#projects"><span>◫</span> المشاريع</a>
-                <a href="#clients"><span>♧</span> العملاء</a>
-                <a href="#employees"><span>♙</span> الموظفون</a>
-                <a href="#offers"><span>▤</span> عروض الأسعار</a>
-                <a href="#tenders"><span>♢</span> المناقصات</a>
-                <a href="#reports"><span>▣</span> التقارير</a>
-                <a href="#dataCenter"><span>▧</span> مركز البيانات</a>
-                <p>الإدارة والإعدادات</p>
-                <a href="#users"><span>♙</span> المستخدمون والصلاحيات</a>
-                <a href="#assistant"><span>✦</span> مساعد تطوير النظام</a>
-                <a href="#settings"><span>⚙</span> إعدادات النظام</a>
-            </nav>
-            <div class="sidebar-footer">
-                <div class="support-card"><span class="support-icon">?</span><b>هل تحتاج للمساعدة؟</b><small>فريق الدعم
-                        متاح لخدمتك</small><button>تواصل معنا <span>←</span></button></div>
-                <div class="profile">
-                    <div class="profile-avatar">E</div>
-                    <div><b>ENGFT</b><small>مدير النظام · كامل الصلاحيات</small></div><button aria-label="خيارات الحساب"
-                        id="changePassword">•••</button>
-                </div>
-            </div>
-        </aside>
-
-        <main class="main-content" id="dashboard">
-            <header class="topbar">
-                <button class="mobile-menu" id="menuToggle" aria-label="فتح القائمة">☰</button>
-                <div class="welcome"><span>مرحباً مهندس فتح الرحمن</span><small>نظرة سريعة على أداء منظمة I D H
-                        الخيرية</small></div>
-                <div class="top-actions">
-                    <label class="search"><span>⌕</span><input id="searchInput" type="search"
-                            placeholder="ابحث في النظام" /></label>
-                    <button class="icon-btn notification" id="notificationBtn"
-                        aria-label="الإشعارات"><span>♧</span><i>3</i></button>
-                    <button class="icon-btn theme-toggle" id="themeToggle" aria-label="تفعيل الوضع الداكن"
-                        title="الوضع الداكن"><span>☾</span></button>
-                    <label class="language-picker" aria-label="اختيار اللغة"><span>文</span><select id="languageSelect">
-                            <option value="ar">العربية</option>
-                            <option value="en">English</option>
-                        </select></label>
-                    <button class="date-button"><span>▣</span> 25 سبتمبر 2026 <span>⌄</span></button>
-                    <button class="filter-btn logout-btn" id="logoutButton" type="button" aria-label="تسجيل الخروج"
-                        title="تسجيل الخروج">تسجيل الخروج</button>
-                </div>
-            </header>
-
-            <section class="hero-banner">
-                <div class="hero-copy"><small>نظرة شاملة وفعالة</small>
-                    <h1>لوحة المعلومات</h1>
-                    <p>مركز واحد لمتابعة مشاريع ومبادرات وعملاء منظمة I D H الخيرية</p>
-                </div>
-                <div class="hero-mark logo-holder"><img src="idh-logo.svg" alt="شعار منظمة I D H الخيرية" /><span>منظمة
-                        I D H الخيرية</span></div>
-            </section>
-
-            <section class="stats-grid" id="clients" aria-label="الإحصائيات الرئيسية">
-                <article class="stat-card accent-green">
-                    <div class="stat-icon">↗</div>
-                    <div class="stat-label">المشاريع</div><strong>61 <small>مشروع</small></strong>
-                    <div class="trend positive">قيمة العقود <span>3,555,559 ر.س</span></div>
-                </article>
-                <article class="stat-card accent-blue">
-                    <div class="stat-icon">♧</div>
-                    <div class="stat-label">العملاء</div><strong>28 <small>عميل مسجل</small></strong>
-                    <div class="trend positive">قاعدة عملاء نشطة</div>
-                </article>
-                <article class="stat-card accent-orange">
-                    <div class="stat-icon">▤</div>
-                    <div class="stat-label">المناقصات</div><strong>22 <small>تحت الدراسة</small></strong>
-                    <div class="trend positive">حالة متابعة مستمرة</div>
-                </article>
-                <article class="stat-card accent-purple">
-                    <div class="stat-icon">◇</div>
-                    <div class="stat-label">منافستي</div><strong>23,066,625 <small>ر.س</small></strong>
-                    <div class="trend positive">إجمالي العروض</div>
-                </article>
-            </section>
-
-            <section class="dashboard-grid" id="projects">
-                <article class="panel project-feed" id="offers">
-                    <div class="panel-heading">
-                        <div>
-                            <h2>آخر المشاريع</h2><small>المتابعة اليومية</small>
-                        </div><button class="more-btn">عرض الكل ←</button>
-                    </div>
-                    <div class="project-list">
-                        <div class="project-row"><span class="project-tag teal">مشروع</span>
-                            <div><b>الدفاع المدني - إدارة الفنون</b><small>مشروع قائم · صيانة وتشغيل</small></div>
-                            <strong>8,765 <small>ر.س</small></strong>
-                        </div>
-                        <div class="project-row"><span class="project-tag blue">توريد</span>
-                            <div><b>توريد وتركيب درابزين</b><small>شركة التكامل الكاملة الصناعية</small></div>
-                            <strong>32,666 <small>ر.س</small></strong>
-                        </div>
-                        <div class="project-row"><span class="project-tag yellow">عرض</span>
-                            <div><b>تجهيز قاعة الاجتماعات</b><small>إدارة المشتريات المركزية</small></div>
-                            <strong>544,100 <small>ر.س</small></strong>
-                        </div>
-                    </div>
-                </article>
-                <article class="panel tenders-feed" id="tenders">
-                    <div class="panel-heading">
-                        <div>
-                            <h2>المناقصات</h2><small>آخر طلبات الشراء</small>
-                        </div><button class="more-btn">عرض السجل ←</button>
-                    </div>
-                    <div class="tender-list">
-                        <div class="tender-row"><span class="hash">#</span>
-                            <div><b>تمديدات المواقع والمنافذ</b><small>جامعة الملك سعود · مرجع 260739011199</small>
-                            </div><strong>2026-09-20</strong>
-                        </div>
-                        <div class="tender-row"><span class="hash">#</span>
-                            <div><b>تخصيص سيسب بن</b><small>الشركة التقنية للاتصالات الحديثة</small></div>
-                            <strong>2026-09-19</strong>
-                        </div>
-                    </div>
-                </article>
-            </section>
-
-            <section class="panel transactions" id="reports">
-                <div class="panel-heading">
-                    <div>
-                        <h2>أحدث التبرعات</h2><small>آخر العمليات المسجلة في النظام</small>
-                    </div>
-                    <div class="table-actions"><button class="filter-btn" id="filterBtn">≡ تصفية</button><button
-                            class="more-btn">عرض الكل ←</button></div>
-                </div>
-                <div class="table-wrap">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>المتبرع</th>
-                                <th>المشروع</th>
-                                <th>التاريخ</th>
-                                <th>طريقة الدفع</th>
-                                <th>المبلغ</th>
-                                <th>الحالة</th>
-                            </tr>
-                        </thead>
-                        <tbody id="transactionsBody">
-                            <tr>
-                                <td><span class="donor-avatar green-bg">م</span><span class="person">محمد
-                                        العتيبي<small>#IDH-4521</small></span></td>
-                                <td>سقيا الماء</td>
-                                <td>25 سبتمبر 2026</td>
-                                <td><span class="payment">بطاقة ائتمانية</span></td>
-                                <td class="amount">5,000 ر.س</td>
-                                <td><span class="status complete">مكتمل</span></td>
-                            </tr>
-                            <tr>
-                                <td><span class="donor-avatar blue-bg">س</span><span class="person">سارة
-                                        القحطاني<small>#IDH-4520</small></span></td>
-                                <td>تعليم وتمكين</td>
-                                <td>24 سبتمبر 2026</td>
-                                <td><span class="payment">تحويل بنكي</span></td>
-                                <td class="amount">2,500 ر.س</td>
-                                <td><span class="status complete">مكتمل</span></td>
-                            </tr>
-                            <tr>
-                                <td><span class="donor-avatar orange-bg">خ</span><span class="person">خالد
-                                        السالم<small>#IDH-4519</small></span></td>
-                                <td>سكن كريم</td>
-                                <td>24 سبتمبر 2026</td>
-                                <td><span class="payment">Apple Pay</span></td>
-                                <td class="amount">1,000 ر.س</td>
-                                <td><span class="status pending">قيد المراجعة</span></td>
-                            </tr>
-                            <tr>
-                                <td><span class="donor-avatar purple-bg">ن</span><span class="person">نورة
-                                        إبراهيم<small>#IDH-4518</small></span></td>
-                                <td>رعاية صحية</td>
-                                <td>23 سبتمبر 2026</td>
-                                <td><span class="payment">بطاقة ائتمانية</span></td>
-                                <td class="amount">750 ر.س</td>
-                                <td><span class="status complete">مكتمل</span></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </section>
-            <section class="admin-tools panel" id="users" aria-label="مركز عمليات مدير النظام">
-                <div class="panel-heading">
-                    <div>
-                        <h2>مركز عمليات مدير النظام</h2><small>إدارة كاملة للبيانات والاتصالات داخل النظام</small>
-                    </div><span class="admin-badge">كامل الصلاحيات</span>
-                </div>
-                <div class="tool-grid">
-                    <button class="tool-btn" id="addRecord"><span class="tool-symbol add">＋</span><b>إضافة
-                            سجل</b><small>مشروع أو عميل أو مناقصة</small></button>
-                    <button class="tool-btn" id="deleteRecord"><span class="tool-symbol delete">⌫</span><b>مسح
-                            سجل</b><small>حذف عنصر محدد من البيانات</small></button>
-                    <button class="tool-btn" id="sendMessage"><span class="tool-symbol send">➤</span><b>إرسال
-                            رسالة</b><small>إشعار إلى أعضاء النظام</small></button>
-                    <button class="tool-btn" id="inboxButton"><span class="tool-symbol receive">↓</span><b>الوارد
-                            والاستقبال</b><small>عرض الرسائل والطلبات الواردة</small></button>
-                    <button class="tool-btn" id="exportData"><span class="tool-symbol export">⇩</span><b>تصدير
-                            البيانات</b><small>تنزيل نسخة من معلومات النظام</small></button>
-                    <button class="tool-btn danger-tool" id="clearData"><span
-                            class="tool-symbol delete">✕</span><b>إفراغ النظام</b><small>حذف البيانات المحلية
-                            بالكامل</small></button>
-                </div>
-                <div class="inbox-preview" id="inboxPreview" hidden><b>الوارد الأخير</b><span>طلب تحديث بيانات مشروع سكن
-                        كريم <small>منذ 8 دقائق</small></span><span>رسالة من قسم المتابعة <small>منذ 24
-                            دقيقة</small></span></div>
-            </section>
-            <section class="workspace-panel panel" id="workspacePanel" hidden>
-                <div class="panel-heading">
-                    <div>
-                        <p class="eyebrow">مساحة الإدارة</p>
-                        <h2 id="workspaceTitle">إدارة القسم</h2><small id="workspaceSubtitle">يمكنك الإضافة والتعديل
-                            والحذف والحفظ</small>
-                    </div>
-                    <button class="filter-btn" id="closeWorkspace">العودة للرئيسية ←</button>
-                </div>
-                <div id="workspaceContent"></div>
-            </section>
-            <section class="communications-grid" id="settings">
-                <article class="panel social-panel">
-                    <div class="panel-heading">
-                        <div>
-                            <h2>قنوات التواصل الاجتماعي</h2><small>حسابات منظمة I D H الرسمية</small>
-                        </div><button class="more-btn" id="editChannels">تعديل القنوات ←</button>
-                    </div>
-                    <div class="social-list"><a href="https://wa.me/" target="_blank" rel="noreferrer"><span
-                                class="social-icon whatsapp">◔</span><span><b>واتساب الأعمال</b><small>تواصل مباشر مع
-                                    المستفيدين</small></span><strong>متصل</strong></a><a
-                            href="https://www.facebook.com/" target="_blank" rel="noreferrer"><span
-                                class="social-icon facebook">f</span><span><b>فيسبوك</b><small>صفحة المنظمة
-                                    الرسمية</small></span><strong>متصل</strong></a><a href="https://www.youtube.com/"
-                            target="_blank" rel="noreferrer"><span
-                                class="social-icon youtube">▶</span><span><b>يوتيوب</b><small>حملات وتقارير
-                                    المنظمة</small></span><strong>متصل</strong></a><a href="https://www.instagram.com/"
-                            target="_blank" rel="noreferrer"><span
-                                class="social-icon instagram">◎</span><span><b>إنستغرام</b><small>أخبار ومبادرات I D
-                                    H</small></span><strong>متصل</strong></a></div>
-                </article>
-                <article class="panel email-wallet">
-                    <div class="panel-heading">
-                        <div>
-                            <h2>محفظة البريد الإلكتروني</h2><small>إدارة مراسلات المنظمة</small>
-                        </div><button class="more-btn" id="composeEmail">＋ رسالة جديدة</button>
-                    </div>
-                    <div class="email-stats">
-                        <div><strong>24</strong><span>الوارد</span></div>
-                        <div><strong>8</strong><span>غير مقروء</span></div>
-                        <div><strong>16</strong><span>مرسل</span></div>
-                    </div>
-                    <div class="email-account"><span class="mail-icon">@</span>
-                        <div><b>itis@mydutyto.help</b><small>الحساب الرئيسي للمنظمة</small></div><span
-                            class="online-dot"></span>
-                    </div><button class="email-open" id="openEmail">فتح صندوق البريد <span>←</span></button>
-                </article>
-            </section>
-            <footer><span>© 2026 منظمة I D H الخيرية</span><span>آخر تحديث: منذ 5 دقائق</span></footer>
-        </main>
+  <a class="skip" href="#content" data-en="Skip to content">تخطي إلى المحتوى</a>
+  <canvas id="net" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="FT7ajam">
+      <span class="mark" aria-hidden="true">FT</span>
+      <span>FT7ajam</span>
+    </a>
+    <nav id="navLinks" class="nav-links" aria-label="أقسام الصفحة">
+      <a href="#top" data-en="Home">الرئيسية</a>
+      <a href="#about" data-en="About">نبذة</a>
+      <a href="#skills" data-en="Skills">المهارات</a>
+      <a href="#services" data-en="Services">الخدمات</a>
+      <a href="#projects" data-en="Projects">المشاريع</a>
+      <a href="#contact" data-en="Contact">تواصل</a>
+    </nav>
+    <div class="header-tools">
+      <button type="button" id="langToggle" class="lang-btn" aria-pressed="false" aria-label="Switch to English">EN</button>
+      <button type="button" id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navLinks" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-    <div class="toast" id="toast" role="status"></div>
-    <script src="app.js"></script>
-</body>
+  </header>
 
+  <main id="content">
+    <div class="wrap hero" id="top">
+      <div class="hero-copy">
+        <p class="kicker" data-en="Programming · Networks · Systems">برمجة · شبكات · أنظمة</p>
+        <h1 data-en="Eng. Fathelrahman Hajam">م. فتح الرحمن هجام</h1>
+        <p class="name-sub" data-en="م. فتح الرحمن هجام">Eng. Fathelrahman Hajam</p>
+        <p class="role" data-en="Programming and Networks Engineer">مهندس برمجة وشبكات</p>
+        <p class="tagline" data-en="I build systems for companies and organizations, write code and creative algorithms, and manage projects from the idea through to operation.">أبني أنظمة للشركات والمنظمات، وأكتب الأكواد والخوارزميات، وأدير المشاريع من الفكرة حتى التشغيل.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/249995990007" target="_blank" rel="noopener noreferrer" data-en="WhatsApp">واتساب</a>
+          <a class="btn btn-ghost" href="mailto:ftoohhaja35@gmail.com" data-en="Email">البريد</a>
+          <a class="btn btn-ghost" href="#contact" data-en="Contact">تواصل</a>
+        </div>
+        <p class="hero-phone"><a href="tel:+249995990007" dir="ltr">+249 995 990 007</a></p>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait">
+          <img src="assets/profile.jpg" width="760" height="760" alt="صورة م. فتح الرحمن هجام" data-alt-ar="صورة م. فتح الرحمن هجام" data-alt-en="Portrait of Eng. Fathelrahman Hajam" fetchpriority="high" decoding="async">
+        </div>
+        <p class="portrait-caption">FT7ajam</p>
+      </div>
+    </div>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="index">01</span>
+          <h2 id="about-title" data-en="About">نبذة</h2>
+        </div>
+        <div class="panel about-grid">
+          <p data-en="I am an engineer focused on programming and networks. I design and build systems for companies and organizations, manage projects and institutions, and write project documents that are clear enough to carry out.">أنا مهندس متخصص في البرمجة والشبكات. أصمّم وأبني أنظمة تخدم الشركات والمنظمات، وأدير المشاريع والمؤسسات، وأكتب وثائق المشاريع بصياغة واضحة يمكن تنفيذها.</p>
+          <p data-en="The work spans several operating environments, CCTV installation, mobile programming, and professional AI-generated images. Alongside the technical side, I have experience in humanitarian work and organization management.">يغطي العمل بيئات تشغيل متعددة، وتركيب كاميرات المراقبة، وبرمجة الهواتف، وإنتاج صور احترافية بالذكاء الاصطناعي. وإلى جانب الجانب التقني، لدي خبرة في العمل الإنساني وإدارة المنظمات.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="index">02</span>
+          <h2 id="skills-title" data-en="Systems and platforms">الأنظمة والبيئات</h2>
+        </div>
+        <p class="lead" data-en="Operating systems and platforms I use in day-to-day engineering work.">أنظمة تشغيل ومنصات أستخدمها في العمل الهندسي اليومي.</p>
+        <ul class="os-list">
+          <li class="os-card">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M8 18v2M16 18v2M7 20h10"/><path d="M8 10h2M12 10h4M8 13h8"/></svg>
+            </span>
+            <span class="os-name" data-en="Kali Linux">كالي لينكس</span>
+            <span class="os-sub" data-en="كالي لينكس">Kali Linux</span>
+          </li>
+          <li class="os-card">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+            </span>
+            <span class="os-name" data-en="Red Hat">ريد هات</span>
+            <span class="os-sub" data-en="ريد هات">Red Hat</span>
+          </li>
+          <li class="os-card">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M12 15v5M4 12h5M15 12h5"/></svg>
+            </span>
+            <span class="os-name" data-en="Ubuntu">أوبونتو</span>
+            <span class="os-sub" data-en="أوبونتو">Ubuntu</span>
+          </li>
+          <li class="os-card">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1.5"/><rect x="14" y="4" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/></svg>
+            </span>
+            <span class="os-name" data-en="Odoo">أودو</span>
+            <span class="os-sub" data-en="أودو">Odoo</span>
+          </li>
+          <li class="os-card">
+            <span class="os-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+            </span>
+            <span class="os-name" data-en="Windows">ويندوز</span>
+            <span class="os-sub" data-en="ويندوز">Windows</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="index">03</span>
+          <h2 id="services-title" data-en="Services">الخدمات</h2>
+        </div>
+        <p class="lead" data-en="Practical work for people, companies, and organizations.">عمل عملي للأفراد والشركات والمنظمات.</p>
+        <div class="cards">
+          <article class="service">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h4l2-2h4l2 2h4v11H4z"/><circle cx="12" cy="13" r="3"/></svg></div>
+            <h3 data-en="CCTV installation">تركيب كاميرات المراقبة</h3>
+            <p data-en="Camera setup and monitoring systems for sites that need a clear view of what is happening.">تجهيز كاميرات وأنظمة مراقبة للمواقع التي تحتاج رؤية واضحة لما يجري.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="18" rx="2"/><path d="M11 18h2"/></svg></div>
+            <h3 data-en="Mobile programming">برمجة الهواتف</h3>
+            <p data-en="Software work on mobile phones, shaped around the task at hand.">عمل برمجي على الهواتف المحمولة بحسب طبيعة المهمة المطلوبة.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
+            <h3 data-en="Systems for organizations">أنظمة للشركات والمنظمات</h3>
+            <p data-en="Building operational systems that companies and organizations can run their daily work on.">بناء أنظمة تشغيلية تعتمد عليها الشركات والمنظمات في عملها اليومي.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h8l5 5v13H7z"/><path d="M15 3v5h5M9 13h7M9 17h5"/></svg></div>
+            <h3 data-en="Project editing and writing">تحرير وكتابة المشاريع</h3>
+            <p data-en="Editing and writing projects so the idea, scope, and plan are clear enough to execute.">صياغة المشاريع وتحريرها بحيث تكون الفكرة والنطاق والخطة قابلة للتنفيذ.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="9" r="2.2"/><circle cx="16" cy="9" r="2.2"/><path d="M4.5 18c.6-2.2 2.2-3.4 3.5-3.4S11 15.8 11.6 18M12.4 18c.6-2.2 2.2-3.4 3.5-3.4s3 .1 3.6 3.4"/></svg></div>
+            <h3 data-en="Humanitarian work">العمل الإنساني</h3>
+            <p data-en="Experience with humanitarian programs and with organizing the work around them.">خبرة في البرامج الإنسانية وفي تنظيم العمل المرتبط بها.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h11v14H8z"/><path d="M5 7h3v13H5z"/><path d="M11 9h5M11 13h5"/></svg></div>
+            <h3 data-en="Project and organization management">إدارة المشاريع والمنظمات</h3>
+            <p data-en="Planning, coordination, and management so teams and institutions stay on a clear path.">تخطيط العمل وتنسيقه وإدارته حتى تبقى الفرق والمؤسسات على مسار واضح.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 15l5-4 4 3 3-2 6 4"/><path d="M16 4l1 2 2 .4-1.6 1.3.5 2L16 8.8 13.1 9.7l.5-2L12 6.4 14 6z"/></svg></div>
+            <h3 data-en="AI-generated images">صور بالذكاء الاصطناعي</h3>
+            <p data-en="Professional images produced with AI for identities, campaigns, and presentations.">إنتاج صور احترافية بالذكاء الاصطناعي للهويات والحملات والعروض.</p>
+          </article>
+          <article class="service">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg></div>
+            <h3 data-en="Code and algorithms">أكواد وخوارزميات</h3>
+            <p data-en="Crafting code and creative algorithms aimed at a specific problem.">صياغة الأكواد والخوارزميات الإبداعية لمعالجة مسألة بعينها.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      PROJECTS — edit these cards when a real project is ready.
+      Arabic text is the element content. English is the data-en attribute.
+      Replace the href on each "project-link" with the project URL.
+      المشاريع — عدّل البطاقات عند جاهزية المشروع: النص العربي داخل العنصر، والإنجليزي في data-en، والرابط في href.
+    -->
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="index">04</span>
+          <h2 id="projects-title" data-en="Projects">المشاريع</h2>
+        </div>
+        <p class="lead" data-en="Placeholder cards. Edit the title, description, and link in index.html when a project is ready.">بطاقات مبدئية. عدّل العنوان والوصف والرابط داخل index.html عندما يجهز المشروع.</p>
+        <div class="projects">
+          <article class="project">
+            <div class="project-top">
+              <span>PROJECT_01</span>
+              <span class="chip" data-en="Draft">مسودة</span>
+            </div>
+            <h3 data-en="Organization system">نظام مؤسسي</h3>
+            <p data-en="An operational system for a company or organization. Replace this text with the real project.">نظام تشغيلي لشركة أو منظمة. استبدل هذا النص بوصف المشروع الفعلي.</p>
+            <a class="project-link" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="On GitHub">على GitHub</a>
+          </article>
+          <article class="project">
+            <div class="project-top">
+              <span>PROJECT_02</span>
+              <span class="chip" data-en="Draft">مسودة</span>
+            </div>
+            <h3 data-en="Network setup">بنية شبكات</h3>
+            <p data-en="A network design and rollout. Replace this text with the real project.">تصميم شبكة وتنفيذها. استبدل هذا النص بوصف المشروع الفعلي.</p>
+            <a class="project-link" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="On GitHub">على GitHub</a>
+          </article>
+          <article class="project">
+            <div class="project-top">
+              <span>PROJECT_03</span>
+              <span class="chip" data-en="Draft">مسودة</span>
+            </div>
+            <h3 data-en="Applied algorithm">خوارزمية تطبيقية</h3>
+            <p data-en="A custom program or algorithm. Replace this text with the real project.">برنامج أو خوارزمية مخصصة. استبدل هذا النص بوصف المشروع الفعلي.</p>
+            <a class="project-link" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="On GitHub">على GitHub</a>
+          </article>
+        </div>
+        <div class="github-row">
+          <a class="btn btn-ghost" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer" data-en="Repositories on GitHub">المستودعات على GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="index">05</span>
+          <h2 id="contact-title" data-en="Contact">تواصل</h2>
+        </div>
+        <p class="lead" data-en="Phone, WhatsApp, or email.">هاتف، واتساب، أو بريد.</p>
+        <div class="contact-grid">
+          <a class="contact-card" href="tel:+249995990007">
+            <span class="contact-label" data-en="Phone">هاتف</span>
+            <span class="contact-value" dir="ltr">+249 995 990 007</span>
+          </a>
+          <a class="contact-card" href="https://wa.me/249995990007" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label" data-en="WhatsApp">واتساب</span>
+            <span class="contact-value" dir="ltr">+249 995 990 007</span>
+          </a>
+          <a class="contact-card" href="mailto:ftoohhaja35@gmail.com">
+            <span class="contact-label" data-en="Email">البريد</span>
+            <span class="contact-value" dir="ltr">ftoohhaja35@gmail.com</span>
+          </a>
+          <a class="contact-card" href="https://github.com/ftoohhaja35-arch" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label" data-en="GitHub">GitHub</span>
+            <span class="contact-value" dir="ltr">ftoohhaja35-arch</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year">2026</span> FT7ajam</p>
+      <p data-en="Eng. Fathelrahman Hajam — programming and networks.">م. فتح الرحمن هجام — برمجة وشبكات.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
 </html>
